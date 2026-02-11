@@ -4,11 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./styles/styles.css">
-  <title>Feliz cumpleaños, mi amor ❤️</title>
+  <title>Feliz sexto mes, mi amor hermosa 🥰</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" href='data:image/svg+xml;utf8,<?xml version="1.0" encoding="utf-8"?>%3Csvg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"%3E%3Crect x="8" y="20" width="48" height="32" rx="3" ry="3" fill="%23D8432A"/%3E%3Crect x="8" y="14" width="48" height="12" rx="3" ry="3" fill="%23F05545"/%3E%3Crect x="29" y="14" width="6" height="38" rx="1" fill="%23FFD54F"/%3E%3Crect x="8" y="30" width="48" height="6" rx="1" fill="%23FFD54F"/%3E%3Cpath d="M0,-2 C6,-10 14,-8 12,-2 C10,4 2,6 0,2 C-2,6 -10,4 -12,-2 C-14,-8 -6,-10 0,-2 Z" transform="translate(32,18)" fill="%23FFD54F" stroke="%23FFB300" stroke-width="0.6"/%3E%3Cellipse cx="32" cy="18.5" rx="2.6" ry="1.6" fill="%23FFB300"/%3E%3C/svg%3E' type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  />
 </head>
 <body>
   <main>
@@ -16,76 +20,58 @@
       <div class="u-wrapper">
         <div class="content">
           <div class="letter">
-            <h1 class="letter__title title">Feliz cumpleaños, mi amor hermosa ❤️</h1>
-            <figure class="letter__imageContainer">
-              <img class="letter__image" src="./assets/cake.png" height="436" width="360" alt="Pastel de cumpleaños" />
+            <figure class="letter__imageContainer fade-in ">
+              <img class="title__image" src="./assets/4.png" height="568" width="850" alt="Feliz sexto mes, mi amor hermosa 🥰" />
             </figure>
-            <button class="letter__cta cta-primary" id="open-modal">Esto es para ti ❤️</button>
+            <div class="swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <figure class="letter__imageContainer">
+                    <img class="letter__image" src="./assets/1.jpg" height="436" width="360" alt="foto con el amor de mi vida" />
+                  </figure>
+                </div>
+                <div class="swiper-slide">
+                  <figure class="letter__imageContainer">
+                    <img class="letter__image" src="./assets/2.jpg" height="436" width="360" alt="foto con el amor de mi vida" />
+                  </figure>
+                </div>
+                <div class="swiper-slide">
+                  <figure class="letter__imageContainer">
+                    <img class="letter__image" src="./assets/3.jpg" height="436" width="360" alt="foto con el amor de mi vida" />
+                  </figure>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+
+              <div class="swiper-scrollbar"></div>
+            </div>
+            <div class="description-container">
+              <p class="description">
+                Gracias por ser tan especial ❤️
+                <strong>Eres el amor de mi vida</strong> y mi corazón es todo tuyo 🥰❤️
+              </p>
+              <p class="description">
+                Desde que llegaste a mi vida siento que cada día es especial, siento que mi corazón late por ti, siento que soy demasiado afortunado, siento que mi corazón es todo tuyo, siento demasiadas cosas hermosas ❤️
+                <strong>Mi amor por ti es demasiado grande</strong> ❤️. <br />
+                Eres muy especial e importante para mí, amor de mi vida 🥰😍.
+              </p>
+              <p class="description">
+                <strong>Estoy muy enamorado de ti</strong> ❤️ <br />
+                Cada día te amo más ❤️
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
-    <div class="overlay" id="overlay">
-      <div class="modal" id="modal">
-        <button class="modal__close-icon" aria-label="Cerrar modal" title="Cerrar modal" id="close-modal">
-        </button>
-        <div id="form-section">
-          <h2 class="modal__title" tabindex="0" id="modal-title">Tu sorpresa está protegida ❤️</h2>
-          <div class="modal__body">
-            <p class="modal__description">
-              Preparé algo muy especial para ti, mi amor hermosa 🥰.
-              Hoy, en algún lugar, estará escondido un código secreto esperando que lo encuentres.
-              Cuando lo tengas, escríbelo aquí y la sorpresa se revelará solo para ti, amor 💫
-            </p>
-            <p class="modal__description">
-              Me siento muy afortunado de tu hermosa presencia en mi vida 🥰. Desde que llegaste
-              mi mundo se llenó de mucho amor. Eres la maravilla y lo más bonito de mi mundo ❤️.
-              Te amo con todas mis fuerzas ❤️
-            </p>
-            <form class="form" onsubmit="validateSecretCode(event)" id="form">
-              <label class="form__label" for="code">Ingresa el código secreto</label>
-              <div>
-                <input
-                  class="form__input"
-                  type="text"
-                  id="secret-code"
-                  name="secret-code"
-                />
-                <button
-                class="form__button cta-primary"
-                type="submit"
-                >Desbloquear</button>
-              </div>
-              <p id="error" class="form__error-message">Código incorrecto, mi amor ❤️</p>
-            </form>
-          </div>
-        </div>
-        <div id="surprise-section" class="surprise-section hidden">
-          <h2 class="modal__title" tabindex="0">🎉 ¡Sorpresa! 🎉</h2>
-          <figure class="surprise-section__image-container">
-            <img class="surprise-section__image" height="340" width="366" src="./assets/regalos.png" />
-          </figure>
-          <p class="modal__description">
-            <strong>Feliz cumpleaños, mi amor hermosa</strong> ❤️. Eres la maravilla y 
-            lo más bonito de mi mundo, eres mi hogar y a quien amo 
-            con todo mi corazón ❤️.
-          </p>
-          <p class="modal__description">
-            Me siento muy afortunado de tu 
-            hermosa presencia en mi vida 🥰. Este día es muy especial 🥰, 
-            deseo que este nuevo año te abrace tan bonito como tú me abrazas 
-            a mí ❤️.
-            Te amo mucho, mi amor ❤️
-          </p>
-          <p class="modal__description password"><strong>506</strong></p>
-          <figure class="surprise-section__image-container">
-            <img class="surprise-section__image" height="340" width="366" src="./assets/amor.jpg" />
-          </figure>
-        </div>
-      </div>
-    </div>
+    <section>
+    
+    </section>
   </main>
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
   <script src="./main.js"></script>
 </body>
 </html>
