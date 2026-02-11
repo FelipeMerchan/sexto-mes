@@ -64,7 +64,7 @@ h1 {
 }
 
 .title__image {
-  width: 100%;
+  width: 85%;
   max-width: 400px;
   height: auto;
   object-fit: cover;
