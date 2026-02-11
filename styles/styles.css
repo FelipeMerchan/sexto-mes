@@ -64,7 +64,7 @@ h1 {
 }
 
 .title__image {
-  width: 85%;
+  width: 80%;
   max-width: 400px;
   height: auto;
   object-fit: cover;
@@ -72,13 +72,14 @@ h1 {
 
 .letter__image {
   object-fit: cover;
+  height: 270px;
 }
 
 .swiper {
   width: 100%;
   max-width: 600px;
   height: 300px;
-  margin: var(--space-4) 0;
+  margin: var(--space-4) 0 var(--space-2);
 }
 
 .swiper-button-next,
